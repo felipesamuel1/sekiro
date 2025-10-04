@@ -1,0 +1,164 @@
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(17, 17, 17);
+
+}
+
+.form-login {
+    display: flex;
+    flex-direction: column;
+    align-items: right;
+    gap: 0.1rem;
+    margin-left: auto;
+}
+
+.menu {
+    height: 4rem;
+    padding: 1rem;
+    background-color: black;
+    color: red;
+    align-items: center;
+    display: flex;
+}
+
+.form-login .campo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: auto;
+}
+
+.form-login .campo label {
+    display: inline-block;
+    width: 60px;
+    text-align: right;
+}
+
+.artigo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    padding: 2rem;
+}
+
+.imagem {
+    width: 50%;
+    height: auto;
+    max-width: 600px;
+    border-radius: 8px;
+    border: 1.5px solid rgba(255, 0, 0, 0.348);
+}
+
+.sinopse-texto {
+    color: #ddd;
+    margin-left: 20px;
+    text-align: left;
+    font-size: 18px;
+    max-width: 600px;
+    flex: 1;
+}
+
+.galeria {
+    padding: 2rem;
+    text-align: center;
+    color:#ddd;
+}
+
+.conteudo-galeria {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.texto-galeria {
+    color: #ddd;
+    text-align: left;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+.imagem2{
+    width: 40%;
+    height: auto;
+    max-width: 600px;
+    border-radius: 8px;
+    border: 1.5px solid rgba(255, 0, 0, 0.348);
+}
+footer {
+    background-color: black;
+    color: red;
+    text-align: left;
+    padding: .1rem;
+    width: 100%;
+}
+@media (max-width: 992px) {
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .form-login {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .form-login .campo label {
+        text-align: left;
+        width: auto;
+    }
+
+    .artigo {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .imagem {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .sinopse-texto {
+        font-size: 1rem;
+        background-image: none;
+        background-color: rgba(30, 30, 30, 0.8);
+        border: 1px solid rgba(255, 0, 0, 0.2);
+    }
+
+    .conteudo-galeria {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .imagem2 {
+        width: 80%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+    .menu h1 {
+        font-size: 1.2rem;
+    }
+
+    .form-login input {
+        width: 100%;
+    }
+
+    .artigo,
+    .conteudo-galeria {
+        padding: 1rem;
+    }
+
+    footer {
+        font-size: 0.8rem;
+    }
+}
